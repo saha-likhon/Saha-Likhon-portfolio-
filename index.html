@@ -78,7 +78,7 @@ h2{font-weight:600;font-size:clamp(34px,5.5vw,72px);letter-spacing:-.055em;line-
 .project__art{aspect-ratio:16/9;overflow:hidden;background:var(--g)}.project__art img{width:100%;height:100%;object-fit:cover;display:block}
 .project__body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
 .project h3{font-size:24px;letter-spacing:-.03em;font-weight:600}.project p{color:var(--body);font-size:15px}
-.project .btn{align-self:flex-start;margin-top:auto}
+.project .btn{align-self:flex-start;margin-top:auto}.project__links{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}.project__links .btn{margin-top:0}
 .timeline{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 18px 18px 64px;margin-bottom:28px;overflow:hidden}
 .tl__track{position:relative;height:34px;margin:6px 0;background:rgba(127,127,127,.1);border-radius:6px}
 .tl__track b{position:absolute;left:-52px;top:8px;font:500 11px var(--mono);color:var(--body)}
@@ -230,7 +230,7 @@ mail:'sahalikhon.official@gmail.com',wa:'8801964496575',
 fb:'https://www.facebook.com/profile.php?id=61587990807891',ig:'https://www.instagram.com/saha.stack/',
 tools:['HTML','Supabase','Vercel','GitHub'],
 projects:[
-{n:'VEXON MUSIC',u:'https://github.com/saha-likhon/VEXON-MUSIC',g:'linear-gradient(135deg,#ef4444,#991b1b)',img:'assets/posters/vexon-music.png'},
+{n:'VEXON MUSIC',u:'https://github.com/saha-likhon/VEXON-MUSIC',w:'https://saha-likhon.github.io/VEXON-MUSIC/',g:'linear-gradient(135deg,#ef4444,#991b1b)',img:'assets/posters/vexon-music.png'},
 {n:'Nokshi Keyboard',u:'https://github.com/saha-likhon/Nokshi-Keyboard',g:'linear-gradient(135deg,#174b36,#a83232)',img:'assets/posters/nokshi-keyboard.png'},
 {n:'FoodBox Nalitabari',u:'https://foodboxnalitabari-theta.vercel.app',g:'linear-gradient(135deg,#d9500a,#2f8a4c)',img:'assets/posters/foodbox-nalitabari.png'},
 {n:'Chayer Dam',u:'https://chayerdam.vercel.app',g:'linear-gradient(135deg,#92400e,#d97706)',img:'assets/posters/chayer-dam.png'},
@@ -288,7 +288,7 @@ function render(){
  $('themeBtn').textContent=H.dataset.theme==='dark'?'☀️':'🌙';
  $('tools').innerHTML=C.tools.map(x=>`<li>${x}</li>`).join('');
  const s=t.skills.map(x=>`<span>${x}</span>`).join('');$('strip').innerHTML=s+s+s+s;
- $('projects').innerHTML=C.projects.map((p,i)=>`<a class="project" href="${p.u}" target="_blank" rel="noopener"><div class="project__art" style="background:${p.g}"><img src="${p.img}" alt="${p.n}" loading="lazy"></div><div class="project__body"><h3>${p.n}</h3><p>${(p.d&&p.d[lang])||t['p'+i]||''}</p><span class="btn btn--ghost">${t.visit}</span></div></a>`).join('');
+ $('projects').innerHTML=C.projects.map((p,i)=>`${p.w?'<div class="project">':`<a class="project" href="${p.u}" target="_blank" rel="noopener">`}<div class="project__art" style="background:${p.g}"><img src="${p.img}" alt="${p.n}" loading="lazy"></div><div class="project__body"><h3>${p.n}</h3><p>${(p.d&&p.d[lang])||t['p'+i]||''}</p>${p.w?`<div class="project__links"><a class="btn btn--cream" href="${p.w}" target="_blank" rel="noopener">${t.visit}</a><a class="btn btn--ghost" href="${p.u}" target="_blank" rel="noopener">GitHub ↗</a></div>`:`<span class="btn btn--ghost">${t.visit}</span>`}</div>${p.w?'</div>':'</a>'}`).join('');
  $('steps').innerHTML=t.steps.map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join('');
  $('strengths').innerHTML=t.strengths.map(x=>`<li>${x}</li>`).join('');
  $('facts').innerHTML=t.facts.map(f=>`<dt>${f[0]}</dt><dd>${f[1]}</dd>`).join('');
