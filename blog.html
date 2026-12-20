@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Saha Likhon | Android, Web &amp; Building in Public</title>
+<meta name="description" content="Notes by Rakesh Saha Likhon on building Android apps and websites from Sherpur, Bangladesh: the Nokshi Bangla keyboard, the Nabbo downloader beta, and making this portfolio faster with WebP.">
+<meta name="author" content="Rakesh Saha Likhon">
+<link rel="canonical" href="https://sahalikhon.is-a.dev/blog.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Blog — Saha Likhon">
+<meta property="og:description" content="Notes on building Android apps and websites from Sherpur, Bangladesh.">
+<meta property="og:url" content="https://sahalikhon.is-a.dev/blog.html">
+<meta property="og:image" content="https://sahalikhon.is-a.dev/assets/posters/nokshi-keyboard.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Blog","name":"Saha Likhon Blog","url":"https://sahalikhon.is-a.dev/blog.html","author":{"@type":"Person","name":"Rakesh Saha Likhon","url":"https://sahalikhon.is-a.dev/"}}
+</script>
+<style>
+:root{--bg:#121110;--panel:#1a1917;--panel2:#1f1d1a;--line:#2b2926;--text:#fbf9f5;--body:#a8a39b;--accent:#3b82f6;--cream:#f7f5f1;--ink:#121110}
+[data-theme=light]{--bg:#f7f5f1;--panel:#ffffff;--panel2:#f1ede6;--line:#e5e0d8;--text:#121110;--body:#5c5750;--accent:#2563eb;--cream:#121110;--ink:#f7f5f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--body);font-family:Geist,"Noto Sans Bengali",system-ui,sans-serif;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:920px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:14px;z-index:10;margin-top:14px}
+nav{display:flex;align-items:center;gap:18px;padding:12px 18px;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--panel) 88%,transparent);backdrop-filter:blur(10px)}
+.brand{color:var(--text);font-weight:650;margin-right:auto;white-space:nowrap}
+nav a{font-size:14px}nav a:hover{color:var(--text)}
+.cta{background:var(--cream);color:var(--ink)!important;padding:8px 14px;border-radius:999px;font-weight:600;white-space:nowrap}
+#themeBtn{background:none;border:1px solid var(--line);border-radius:999px;padding:6px 10px;cursor:pointer;font-size:14px}
+main{padding:64px 0 20px}
+.label{font-family:"Geist Mono",monospace;font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase}
+h1{color:var(--text);font-size:clamp(42px,7vw,64px);line-height:1.05;letter-spacing:-.03em;margin:14px 0 16px}
+.lead{font-size:19px;line-height:1.65;max-width:700px;margin:0 0 10px}
+.post{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:26px 0}
+.post img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--panel2)}
+.post .in{padding:26px}
+.meta{font-family:"Geist Mono",monospace;font-size:12px;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+.post h2{color:var(--text);font-size:clamp(24px,3.6vw,32px);letter-spacing:-.02em;margin:10px 0 12px}
+.post p{line-height:1.7;margin:0 0 12px;font-size:16px}
+.more{color:var(--accent);font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:70px;padding:26px 0 44px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+footer a:hover{color:var(--text)}
+@media(max-width:720px){.hide-m{display:none}main{padding-top:44px}.post .in{padding:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><nav>
+<a class="brand" href="index.html">Saha Likhon</a>
+<a class="hide-m" href="index.html#projects">Projects</a>
+<a href="blog.html">Blog</a>
+<a href="index.html#faq">FAQ</a>
+<button id="themeBtn" aria-label="Toggle theme">☀️</button>
+<a class="cta" href="index.html#contact">Let's talk</a>
+</nav></header>
+<main>
+<p class="label">Blog · Notes from Sherpur</p>
+<h1>Things I learn by building.</h1>
+<p class="lead">Short notes on the Android apps and websites I make — what worked, what did not, and what I would do differently next time.</p>
+<article class="post" id="nokshi">
+<img src="assets/posters/nokshi-keyboard.webp" alt="Nokshi Keyboard poster" loading="lazy" decoding="async">
+<div class="in">
+<p class="meta">December 2026 · Android · Nokshi</p>
+<h2>Building Nokshi, a Bangla keyboard people can make their own</h2>
+<p>Most Bangla keyboards force one way of typing. Nokshi starts from the opposite idea: keep the layout you already know — Avro, Jatiya, Probhat, Bangla BD and eight more — and then make everything around it yours, with 160+ themes, 35 fonts and 84 text snippets for the phrases you type every day.</p>
+<p>It is free and open source, needs no account, and is now at v4.0.5. The lesson so far: for a keyboard, small comforts — emoji, GIF, smart suggestions — matter as much as the layouts themselves.</p>
+<a class="more" href="nokshi.html">About Nokshi &amp; download →</a>
+</div>
+</article>
+<article class="post" id="nabbo">
+<img src="assets/posters/yoink.webp" alt="Nabbo downloader poster" loading="lazy" decoding="async">
+<div class="in">
+<p class="meta">December 2026 · Android · Nabbo Beta</p>
+<h2>Nabbo beta: downloading video and audio without the ads</h2>
+<p>Downloader apps are usually full of pop-ups and sign-up walls. Nabbo tries to be the opposite: paste a link, choose the quality, download the video or just the audio. No ads, no account — and a Telegram bot for people who live in Telegram.</p>
+<p>It is still in beta at v0.2.3, so some links will fail and features will change. Shipping early and listening to feedback beats polishing in private.</p>
+<a class="more" href="nabbo.html">About Nabbo &amp; download the beta →</a>
+</div>
+</article>
+<article class="post" id="webp">
+<img src="assets/posters/foodbox-nalitabari.webp" alt="FoodBox Nalitabari project poster" loading="lazy" decoding="async">
+<div class="in">
+<p class="meta">December 2026 · Web · Performance</p>
+<h2>Making this portfolio faster with WebP posters</h2>
+<p>The project posters on this site were PNG files of several hundred kilobytes each — fine on fast Wi-Fi, painful on mobile data. They are now converted to WebP, which keeps the same look at a fraction of the size, and they load lazily as you scroll.</p>
+<p>Same design, same fonts, noticeably less waiting. Speed is a feature, especially for visitors on slower connections.</p>
+<a class="more" href="index.html#projects">See the projects →</a>
+</div>
+</article>
+</main>
+<footer>
+<span>© 2026 Rakesh Saha Likhon · Sherpur, Bangladesh</span>
+<span><a href="index.html">Home</a> · <a href="nokshi.html">Nokshi</a> · <a href="nabbo.html">Nabbo</a> · <a href="index.html#faq">FAQ</a></span>
+</footer>
+</div>
+<script>
+var b=document.getElementById('themeBtn');
+function setTheme(t){document.documentElement.dataset.theme=t;localStorage.setItem('theme',t);b.textContent=t==='dark'?'☀️':'🌙';}
+setTheme(localStorage.getItem('theme')||'dark');
+b.onclick=function(){setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');};
+</script>
+</body>
+</html>
