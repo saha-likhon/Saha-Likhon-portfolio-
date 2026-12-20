@@ -31,7 +31,7 @@ h2{font-weight:600;font-size:clamp(34px,5.5vw,72px);letter-spacing:-.055em;line-
 .nav.hide{transform:translateY(-140%)}
 .nav__name{font-weight:600;letter-spacing:-.03em}
 .nav__links{display:flex;align-items:center;gap:6px}
-.nav__links>a:not(.btn){padding:8px 12px;color:var(--body);font-size:14px}
+.nav__links>a:not(.btn){padding:8px 9px;color:var(--body);font-size:14px}
 .chip{padding:6px 12px;border:1px solid var(--line);border-radius:99px;font-size:13px}
 .btn{display:inline-flex;align-items:center;padding:11px 20px;border-radius:999px;font-weight:500;font-size:14px;transition:transform .2s}
 .btn:hover{transform:translateY(-1px)}
@@ -142,7 +142,7 @@ body.hov .cur--ring{border-color:var(--accent);box-shadow:0 0 18px var(--accent)
 <header class="nav" id="nav">
   <a class="nav__name" href="#top" data-i18n="nav_name"></a>
   <nav class="nav__links">
-    <a href="#work" data-i18n="nav_work"></a><a href="#process" data-i18n="nav_process"></a><a href="#about" data-i18n="nav_about"></a>
+    <a href="#work" data-i18n="nav_work"></a><a href="#process" data-i18n="nav_process"></a><a href="#about" data-i18n="nav_about"></a><a href="blog.html" data-i18n="nav_blog"></a><a href="#faq" data-i18n="nav_faq"></a>
     <button class="chip" id="langBtn" type="button" aria-label="Language"></button>
     <button class="chip" id="themeBtn" type="button" aria-label="Theme"></button>
     <a class="btn btn--cream" href="#contact" data-i18n="nav_talk"></a>
@@ -230,13 +230,13 @@ mail:'sahalikhon.official@gmail.com',wa:'8801964496575',
 fb:'https://www.facebook.com/profile.php?id=61587990807891',ig:'https://www.instagram.com/saha.stack/',
 tools:['HTML','Supabase','Vercel','GitHub'],
 projects:[
-{n:'Nokshi Keyboard',u:'https://github.com/saha-likhon/Nokshi-Keyboard',w:'https://getnokshi.asf.run/',links:[{en:'⬇ Download App',bn:'⬇ অ্যাপ ডাউনলোড',href:'https://github.com/saha-likhon/Nokshi-Keyboard/releases/download/v4.0.5/NokshiKeyboard-v4.0.5-arm64-v8a.apk',kind:'download',autoRepo:'saha-likhon/Nokshi-Keyboard'},{en:'Website',bn:'ওয়েবসাইট',href:'https://getnokshi.asf.run/'},{en:'Telegram',bn:'Telegram',href:'https://t.me/nokshikeyboard'}],g:'linear-gradient(135deg,#174b36,#a83232)',img:'assets/posters/nokshi-keyboard.png'},
-{n:'Nabbo',u:'https://github.com/saha-likhon/Nabbo',w:'https://getnabbo.asf.run/',links:[{en:'⬇ Download Beta',bn:'⬇ বেটা ডাউনলোড',href:'https://github.com/saha-likhon/Nabbo/releases/download/v0.2.3-beta/Nabbo-0.2.3-beta-arm64-v8a.apk',kind:'download',autoRepo:'saha-likhon/Nabbo'},{en:'Website',bn:'ওয়েবসাইট',href:'https://getnabbo.asf.run/'},{en:'Telegram Bot',bn:'Telegram Bot',href:'https://t.me/nabdownloader_bot'}],g:'linear-gradient(135deg,#111111,#f4a62a)',img:'assets/posters/yoink.png'},
+{n:'Nokshi Keyboard',u:'https://github.com/saha-likhon/Nokshi-Keyboard',w:'https://getnokshi.asf.run/',links:[{en:'⬇ Download App',bn:'⬇ অ্যাপ ডাউনলোড',href:'https://github.com/saha-likhon/Nokshi-Keyboard/releases/download/v4.0.5/NokshiKeyboard-v4.0.5-arm64-v8a.apk',kind:'download',autoRepo:'saha-likhon/Nokshi-Keyboard'},{en:'Website',bn:'ওয়েবসাইট',href:'https://getnokshi.asf.run/'},{en:'Telegram',bn:'Telegram',href:'https://t.me/nokshikeyboard'},{en:'Details',bn:'বিস্তারিত',href:'nokshi.html'}],g:'linear-gradient(135deg,#174b36,#a83232)',img:'assets/posters/nokshi-keyboard.png'},
+{n:'Nabbo',u:'https://github.com/saha-likhon/Nabbo',w:'https://getnabbo.asf.run/',links:[{en:'⬇ Download Beta',bn:'⬇ বেটা ডাউনলোড',href:'https://github.com/saha-likhon/Nabbo/releases/download/v0.2.3-beta/Nabbo-0.2.3-beta-arm64-v8a.apk',kind:'download',autoRepo:'saha-likhon/Nabbo'},{en:'Website',bn:'ওয়েবসাইট',href:'https://getnabbo.asf.run/'},{en:'Telegram Bot',bn:'Telegram Bot',href:'https://t.me/nabdownloader_bot'},{en:'Details',bn:'বিস্তারিত',href:'nabbo.html'}],g:'linear-gradient(135deg,#111111,#f4a62a)',img:'assets/posters/yoink.png'},
 {n:'VEXON MUSIC',u:'https://github.com/saha-likhon/VEXON-MUSIC',w:'https://saha-likhon.github.io/VEXON-MUSIC/',links:[{en:'Visit Site',bn:'সাইট দেখুন',href:'https://saha-likhon.github.io/VEXON-MUSIC/',kind:'primary'},{en:'GitHub ↗',bn:'GitHub ↗',href:'https://github.com/saha-likhon/VEXON-MUSIC'}],g:'linear-gradient(135deg,#ef4444,#991b1b)',img:'assets/posters/vexon-music.png'},
 {n:'FoodBox Nalitabari',u:'https://foodboxnalitabari-theta.vercel.app',links:[{en:'Visit Site',bn:'সাইট দেখুন',href:'https://foodboxnalitabari-theta.vercel.app',kind:'primary'}],g:'linear-gradient(135deg,#d9500a,#2f8a4c)',img:'assets/posters/foodbox-nalitabari.png'},
 {n:'Chayer Dam',u:'https://chayerdam.vercel.app',links:[{en:'Visit Site',bn:'সাইট দেখুন',href:'https://chayerdam.vercel.app',kind:'primary'}],g:'linear-gradient(135deg,#92400e,#d97706)',img:'assets/posters/chayer-dam.png'},
 {n:'Ishwar Moni Kutir',u:'https://ishwarmonikuthir.vercel.app',links:[{en:'Visit Site',bn:'সাইট দেখুন',href:'https://ishwarmonikuthir.vercel.app',kind:'primary'}],g:'linear-gradient(135deg,#ff3b2f,#ff9a3c)',img:'assets/posters/ishwar-moni-kutir.png'}],
-en:{nav_name:'Saha Likhon',nav_work:'Projects',nav_process:'Process',nav_about:'About',nav_talk:"Let's talk",
+en:{nav_name:'Saha Likhon',nav_work:'Projects',nav_process:'Process',nav_about:'About',nav_blog:'Blog',nav_faq:'FAQ',faq_label:'04 — FAQ',faq_title:'Questions, answered.',nav_talk:"Let's talk",
 badge:'Open to new projects',name1:'Saha',name2:'Likhon',
 tagline:'Student, aspiring web developer, and AI & technology enthusiast.',
 cta_work:'See my projects',cta_start:'Start a project',hint_card:'GRAB THE CARD ↑',
@@ -252,9 +252,9 @@ about_label:'03 — About',about_title:'I like knowing how things work.',
 about_bio:"Hi, I’m Rakesh Saha Likhon, a student from Bangladesh who loves exploring AI, technology and the digital world. I’m passionate about learning new things, building creative projects and using technology to turn ideas into reality. Besides tech, I enjoy cycling and discovering new possibilities.",
 hint_reveal:'HOVER THE PHOTO',strengths:['Problem solving','Creative thinking','Technology exploration'],
 facts:[['Location','Sherpur, Bangladesh'],['Languages','Bangla, English, Hindi'],['Off screen','Cycling, travelling'],['Dream','To become an engineer']],
-contact_label:'04 — Contact',contact_title:"Let’s build something together.",copy:'Copy',copied:'Copied',
+contact_label:'05 — Contact',contact_title:"Let’s build something together.",copy:'Copy',copied:'Copied',
 collab:"let’s collab",foot:'© 2026 Saha Likhon',skills:['AI Tools','Technology Exploration','HTML','Supabase','Vercel','GitHub']},
-bn:{nav_name:'সাহা লিখন',nav_work:'প্রজেক্ট',nav_process:'প্রক্রিয়া',nav_about:'পরিচিতি',nav_talk:'কথা বলি',
+bn:{nav_name:'সাহা লিখন',nav_work:'প্রজেক্ট',nav_process:'প্রক্রিয়া',nav_about:'পরিচিতি',nav_blog:'ব্লগ',nav_faq:'প্রশ্নোত্তর',faq_label:'০৪ — প্রশ্নোত্তর',faq_title:'সাধারণ প্রশ্নের উত্তর।',nav_talk:'কথা বলি',
 badge:'নতুন প্রজেক্টের জন্য প্রস্তুত',name1:'সাহা',name2:'লিখন',
 tagline:'শিক্ষার্থী, ওয়েব ডেভেলপার হওয়ার পথে, আর AI ও প্রযুক্তির প্রতি আগ্রহী।',
 cta_work:'আমার প্রজেক্ট দেখুন',cta_start:'প্রজেক্ট শুরু করি',hint_card:'কার্ডটা টানুন ↑',
@@ -270,7 +270,7 @@ about_label:'০৩ — পরিচিতি',about_title:'কীভাবে �
 about_bio:'আমি রাকেশ সাহা লিখন, বাংলাদেশের একজন শিক্ষার্থী। AI, প্রযুক্তি আর ডিজিটাল দুনিয়া নিয়ে ঘাঁটতে ভালোবাসি। নতুন কিছু শিখতে, সৃজনশীল প্রজেক্ট বানাতে আর প্রযুক্তি দিয়ে আইডিয়াকে বাস্তব করতে আমার ভালো লাগে। প্রযুক্তির বাইরে সাইক্লিং করি এবং নতুন সম্ভাবনা খুঁজি।',
 hint_reveal:'ছবির উপর মাউস নিন',strengths:['সমস্যা সমাধান','সৃজনশীল ভাবনা','প্রযুক্তি অন্বেষণ'],
 facts:[['অবস্থান','শেরপুর, বাংলাদেশ'],['ভাষা','বাংলা, ইংরেজি, হিন্দি'],['অবসরে','সাইক্লিং, ভ্রমণ'],['স্বপ্ন','ইঞ্জিনিয়ার হওয়া']],
-contact_label:'০৪ — যোগাযোগ',contact_title:'চলুন একসাথে কিছু বানাই।',copy:'কপি',copied:'কপি হয়েছে',
+contact_label:'০৫ — যোগাযোগ',contact_title:'চলুন একসাথে কিছু বানাই।',copy:'কপি',copied:'কপি হয়েছে',
 collab:'চলুন কাজ করি',foot:'© ২০২৬ সাহা লিখন',skills:['AI টুলস','প্রযুক্তি অন্বেষণ','HTML','Supabase','Vercel','GitHub']}
 };
 window.__CFG=null;/*CFG_END*/
@@ -314,7 +314,7 @@ function render(){
  $('themeBtn').textContent=H.dataset.theme==='dark'?'☀️':'🌙';
  $('tools').innerHTML=C.tools.map(x=>`<li>${x}</li>`).join('');
  const s=t.skills.map(x=>`<span>${x}</span>`).join('');$('strip').innerHTML=s+s+s+s;
- $('projects').innerHTML=C.projects.map((p,i)=>`<div class="project"><div class="project__art" style="background:${p.g}"><img src="${p.img}" alt="${p.n}" loading="lazy"></div><div class="project__body"><h3>${p.n}</h3><p>${(p.d&&p.d[lang])||t['p'+i]||''}</p><div class="project__links">${(p.links||[{en:t.visit,bn:t.visit,href:p.w||p.u,kind:'primary'}]).map(l=>`<a class="btn ${l.kind==='download'?'btn--download':l.kind==='primary'?'btn--cream':'btn--ghost'}" href="${(l.autoRepo&&autoDownloadHref[l.autoRepo])||l.href}" target="_blank" rel="noopener"${l.kind==='download'?' download':''}${l.autoRepo?` data-auto-repo="${l.autoRepo}"`:''}>${l[lang]||l.en}</a>`).join('')}</div></div></div>`).join('');
+ $('projects').innerHTML=C.projects.map((p,i)=>`<div class="project"><div class="project__art" style="background:${p.g}"><img src="${p.img}" alt="${p.n}" loading="lazy" decoding="async"></div><div class="project__body"><h3>${p.n}</h3><p>${(p.d&&p.d[lang])||t['p'+i]||''}</p><div class="project__links">${(p.links||[{en:t.visit,bn:t.visit,href:p.w||p.u,kind:'primary'}]).map(l=>`<a class="btn ${l.kind==='download'?'btn--download':l.kind==='primary'?'btn--cream':'btn--ghost'}" href="${(l.autoRepo&&autoDownloadHref[l.autoRepo])||l.href}"${l.href.endsWith('.html')?'':' target="_blank" rel="noopener"'}${l.kind==='download'?' download':''}${l.autoRepo?` data-auto-repo="${l.autoRepo}"`:''}>${l[lang]||l.en}</a>`).join('')}</div></div></div>`).join('');
  $('steps').innerHTML=t.steps.map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join('');
  $('strengths').innerHTML=t.strengths.map(x=>`<li>${x}</li>`).join('');
  $('facts').innerHTML=t.facts.map(f=>`<dt>${f[0]}</dt><dd>${f[1]}</dd>`).join('');
