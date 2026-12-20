@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nokshi Keyboard — Free Bangla Keyboard for Android | Saha Likhon</title>
+<meta name="description" content="Nokshi (নকশী) is a free, open-source Bangla keyboard for Android by Rakesh Saha Likhon: 12 layouts including Avro, Jatiya and Probhat, 160+ themes, 84 snippets, 35 fonts, emoji, GIF and smart suggestions. No account needed.">
+<meta name="author" content="Rakesh Saha Likhon">
+<link rel="canonical" href="https://sahalikhon.is-a.dev/nokshi.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nokshi Keyboard — Free Bangla Keyboard for Android">
+<meta property="og:description" content="12 Bangla layouts, 160+ themes, snippets, fonts, emoji and GIF. Free, open source, no account needed.">
+<meta property="og:url" content="https://sahalikhon.is-a.dev/nokshi.html">
+<meta property="og:image" content="https://sahalikhon.is-a.dev/assets/posters/nokshi-keyboard.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Nokshi Keyboard","operatingSystem":"Android","applicationCategory":"UtilitiesApplication","softwareVersion":"4.0.5","url":"https://sahalikhon.is-a.dev/nokshi.html","downloadUrl":"https://github.com/saha-likhon/Nokshi-Keyboard/releases/download/v4.0.5/Nokshi-Keyboard-v4.0.5-arm64-v8a.apk","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Rakesh Saha Likhon","url":"https://sahalikhon.is-a.dev/"}}
+</script>
+<style>
+:root{--bg:#121110;--panel:#1a1917;--panel2:#1f1d1a;--line:#2b2926;--text:#fbf9f5;--body:#a8a39b;--accent:#3b82f6;--cream:#f7f5f1;--ink:#121110}
+[data-theme=light]{--bg:#f7f5f1;--panel:#ffffff;--panel2:#f1ede6;--line:#e5e0d8;--text:#121110;--body:#5c5750;--accent:#2563eb;--cream:#121110;--ink:#f7f5f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--body);font-family:Geist,"Noto Sans Bengali",system-ui,sans-serif;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:920px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:14px;z-index:10;margin-top:14px}
+nav{display:flex;align-items:center;gap:18px;padding:12px 18px;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--panel) 88%,transparent);backdrop-filter:blur(10px)}
+.brand{color:var(--text);font-weight:650;margin-right:auto;white-space:nowrap}
+nav a{font-size:14px}nav a:hover{color:var(--text)}
+.cta{background:var(--cream);color:var(--ink)!important;padding:8px 14px;border-radius:999px;font-weight:600;white-space:nowrap}
+#themeBtn{background:none;border:1px solid var(--line);border-radius:999px;padding:6px 10px;cursor:pointer;font-size:14px}
+main{padding:64px 0 20px}
+.label{font-family:"Geist Mono",monospace;font-size:12px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase}
+h1{color:var(--text);font-size:clamp(42px,7vw,64px);line-height:1.05;letter-spacing:-.03em;margin:14px 0 16px}
+h2{color:var(--text);font-size:clamp(28px,4vw,36px);letter-spacing:-.02em;margin:0 0 14px}
+.lead{font-size:19px;line-height:1.65;max-width:700px;margin:0}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 0}
+.btn{display:inline-block;background:var(--cream);color:var(--ink);padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.hero-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px;border:1px solid var(--line);margin:36px 0 8px;background:var(--panel2)}
+section{margin-top:56px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{color:var(--text);margin:0 0 8px;font-size:17px}
+.card p{margin:0;line-height:1.6;font-size:15px}
+.big{font-size:32px;color:var(--text);font-weight:700;letter-spacing:-.02em}
+.steps{line-height:1.9;font-size:16px;padding-left:22px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:10px 0}
+summary{cursor:pointer;color:var(--text);font-weight:600}
+details p{line-height:1.65;margin:12px 0 0}
+footer{border-top:1px solid var(--line);margin-top:70px;padding:26px 0 44px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+footer a:hover{color:var(--text)}
+@media(max-width:720px){.hide-m{display:none}main{padding-top:44px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><nav>
+<a class="brand" href="index.html">Saha Likhon</a>
+<a class="hide-m" href="index.html#projects">Projects</a>
+<a href="blog.html">Blog</a>
+<a href="index.html#faq">FAQ</a>
+<button id="themeBtn" aria-label="Toggle theme">☀️</button>
+<a class="cta" href="index.html#contact">Let's talk</a>
+</nav></header>
+<main>
+<p class="label">Android app · v4.0.5 · Free &amp; open source</p>
+<h1>Nokshi Keyboard</h1>
+<p class="lead">নকশী — a modern Bangla keyboard for Android with 12 layouts, 160+ themes, 84 text snippets, 35 fonts, emoji, GIF and smart suggestions. No account needed.</p>
+<div class="btns">
+<a class="btn" href="https://github.com/saha-likhon/Nokshi-Keyboard/releases/download/v4.0.5/Nokshi-Keyboard-v4.0.5-arm64-v8a.apk">⬇ Download App</a>
+<a class="btn ghost" href="https://getnokshi.asf.run" target="_blank" rel="noopener">Website ↗</a>
+<a class="btn ghost" href="https://t.me/nokshikeyboard" target="_blank" rel="noopener">Telegram ↗</a>
+</div>
+<img class="hero-img" src="assets/posters/nokshi-keyboard.webp" alt="Nokshi Keyboard — Bangla keyboard for Android poster" fetchpriority="high">
+<section>
+<h2>Why Nokshi?</h2>
+<div class="grid">
+<div class="card"><div class="big">12</div><h3>Bangla layouts</h3><p>Avro, Jatiya, Probhat, Bangla BD and more — type the way you already know.</p></div>
+<div class="card"><div class="big">160+</div><h3>Themes</h3><p>Make the keyboard yours, from minimal to colourful, in a couple of taps.</p></div>
+<div class="card"><div class="big">84</div><h3>Text snippets</h3><p>Save the phrases you type every day and insert them instantly.</p></div>
+<div class="card"><div class="big">35</div><h3>Fonts</h3><p>Stylish fonts for posts, captions and messages, built right in.</p></div>
+<div class="card"><h3>😀 Emoji &amp; GIF</h3><p>Express yourself without leaving the keyboard.</p></div>
+<div class="card"><h3>✨ Smart suggestions</h3><p>Helpful word suggestions while you type — and no account needed to start.</p></div>
+</div>
+</section>
+<section>
+<h2>How to install</h2>
+<ol class="steps">
+<li>Download the APK with the button above.</li>
+<li>Open the file and allow installation if Android asks.</li>
+<li>Open Nokshi, enable it in your keyboard settings, and pick your favourite Bangla layout.</li>
+</ol>
+</section>
+<section>
+<h2>Questions</h2>
+<details><summary>Is Nokshi free?</summary><p>Yes. Nokshi is free and open source, and you do not need an account to use it.</p></details>
+<details><summary>Which Bangla layouts does it support?</summary><p>12 layouts, including Avro, Jatiya, Probhat and Bangla BD, so you can keep the typing style you are used to.</p></details>
+<details><summary>Who made Nokshi?</summary><p>Rakesh Saha Likhon, an Android app and web developer from Sherpur, Bangladesh. See more work on the <a href="index.html#projects" style="color:var(--accent)">projects page</a>, or read the <a href="blog.html" style="color:var(--accent)">blog</a>.</p></details>
+</section>
+</main>
+<footer>
+<span>© 2026 Rakesh Saha Likhon · Sherpur, Bangladesh</span>
+<span><a href="index.html">Home</a> · <a href="blog.html">Blog</a> · <a href="nabbo.html">Nabbo</a> · <a href="index.html#faq">FAQ</a></span>
+</footer>
+</div>
+<script>
+var b=document.getElementById('themeBtn');
+function setTheme(t){document.documentElement.dataset.theme=t;localStorage.setItem('theme',t);b.textContent=t==='dark'?'☀️':'🌙';}
+setTheme(localStorage.getItem('theme')||'dark');
+b.onclick=function(){setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');};
+</script>
+</body>
+</html>
