@@ -1,0 +1,32 @@
+name: Convert posters to WebP
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "assets/posters/*.png"
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install cwebp
+        run: sudo apt-get update && sudo apt-get install -y webp
+      - name: Convert PNG posters to WebP
+        run: |
+          for f in assets/posters/*.png; do
+            cwebp -q 82 -m 6 -mt "$f" -o "${f%.png}.webp"
+          done
+          ls -lh assets/posters/
+      - name: Commit WebP posters
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/posters/*.webp
+          git diff --cached --quiet || git commit -m "Convert posters to WebP for faster loading"
+          git push
