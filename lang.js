@@ -172,7 +172,7 @@
     var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
       acceptNode: function (node) {
         var p = node.parentElement;
-        if (!p || /^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA)$/.test(p.tagName)) return NodeFilter.FILTER_REJECT;
+        if (!p || /^(SCRIPT|STYLE|NOSCRIPT|TEXTAREA)$/.test(p.tagName) || p.closest('[translate="no"]')) return NodeFilter.FILTER_REJECT;
         if (button && p === button) return NodeFilter.FILTER_REJECT;
         return node.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
       }
@@ -183,7 +183,7 @@
       var next = toBn(node.nodeValue);
       if (next !== node.nodeValue) { node.nodeValue = next; changedNodes.push(node); }
     });
-    document.querySelectorAll("[aria-label],[title],[placeholder],[alt]").forEach(function (el) {
+    document.querySelectorAll("[aria-label],[title],[placeholder],[alt]").forEach(function (el) { if (el.closest('[translate="no"]')) return;
       ["aria-label", "title", "placeholder", "alt"].forEach(function (attr) {
         var v = el.getAttribute(attr);
         if (v) {
