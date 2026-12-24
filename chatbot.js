@@ -1,5 +1,5 @@
-/* AI chatbot widget — simple FAQ assistant (no API key, runs fully in the browser).
-   Answers common questions about Rakesh Saha Likhon in English and Bangla. */
+/* AI chatbot widget — professional FAQ assistant (no API key, runs fully in the browser).
+   Suggested questions are in English; answers work in English and Bangla. */
 (function () {
   'use strict';
   if (document.getElementById('sl-chat-btn')) return;
@@ -46,7 +46,6 @@
     en: 'Sorry, I only answer simple FAQs. Try asking about Nokshi Keyboard, Nabbo, projects, skills or contact — or email sahalikhon.official@gmail.com.',
     bn: 'দুঃখিত, আমি শুধু সাধারণ প্রশ্নের উত্তর দিই। নকশী কীবোর্ড, Nabbo, প্রজেক্ট, দক্ষতা বা যোগাযোগ নিয়ে জিজ্ঞাসা করুন — অথবা ইমেইল করুন sahalikhon.official@gmail.com।'
   };
-
   function isBn(q) { return /[\u0980-\u09FF]/.test(q); }
   function answer(q) {
     var s = q.toLowerCase(), best = null, bestScore = 0;
@@ -61,38 +60,55 @@
 
   var style = document.createElement('style');
   style.textContent =
-    '#sl-chat-btn{position:fixed;right:18px;bottom:18px;z-index:160;width:56px;height:56px;border-radius:50%;border:1px solid var(--line,#333);background:var(--accent,#6c5ce7);color:#fff;font-size:24px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.35)}' +
-    '#sl-chat{position:fixed;right:18px;bottom:86px;z-index:160;width:min(340px,calc(100vw - 36px));max-height:min(480px,calc(100dvh - 110px));display:none;flex-direction:column;border:1px solid var(--line,#333);border-radius:16px;overflow:hidden;background:var(--panel,#16161d);color:var(--text,#f2f2f2);box-shadow:0 16px 40px rgba(0,0,0,.45);font:14px/1.5 system-ui,sans-serif}' +
-    '#sl-chat.open{display:flex}' +
-    '#sl-chat-head{padding:12px 14px;font-weight:700;border-bottom:1px solid var(--line,#333);display:flex;justify-content:space-between;align-items:center}' +
-    '#sl-chat-head button{background:none;border:0;color:inherit;font-size:18px;cursor:pointer}' +
-    '#sl-chat-log{padding:12px;overflow-y:auto;display:flex;flex-direction:column;gap:8px}' +
-    '.sl-msg{max-width:85%;padding:8px 11px;border-radius:12px;white-space:pre-wrap;word-break:break-word}' +
-    '.sl-bot{align-self:flex-start;background:rgba(127,127,127,.18)}' +
-    '.sl-user{align-self:flex-end;background:var(--accent,#6c5ce7);color:#fff}' +
-    '#sl-chat-chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 10px}' +
-    '#sl-chat-chips button{border:1px solid var(--line,#444);background:none;color:inherit;border-radius:999px;padding:4px 10px;cursor:pointer;font-size:12px}' +
-    '#sl-chat-form{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line,#333)}' +
-    '#sl-chat-input{flex:1;min-width:0;border:1px solid var(--line,#444);border-radius:10px;padding:9px;background:transparent;color:inherit}' +
-    '#sl-chat-form button{border:0;border-radius:10px;padding:9px 14px;background:var(--accent,#6c5ce7);color:#fff;cursor:pointer}';
+    '@keyframes sl-pop{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}' +
+    '@keyframes sl-pulse{0%{box-shadow:0 0 0 0 rgba(46,213,115,.55)}70%{box-shadow:0 0 0 9px rgba(46,213,115,0)}100%{box-shadow:0 0 0 0 rgba(46,213,115,0)}}' +
+    '#sl-chat-btn{position:fixed;right:20px;bottom:20px;z-index:9999;display:flex;align-items:center;gap:9px;height:62px;padding:0 22px 0 18px;border:1px solid rgba(255,255,255,.25);border-radius:999px;background:linear-gradient(135deg,#6c5ce7,#4834d4 55%,#00b894);color:#fff;font:700 16px/1 system-ui,sans-serif;cursor:pointer;box-shadow:0 14px 36px rgba(72,52,212,.45);transition:transform .2s,box-shadow .2s}' +
+    '#sl-chat-btn:hover{transform:translateY(-3px);box-shadow:0 20px 44px rgba(72,52,212,.55)}' +
+    '#sl-chat-btn .sl-dot{width:11px;height:11px;border-radius:50%;background:#2ed573;animation:sl-pulse 2s infinite}' +
+    '#sl-chat{position:fixed;right:20px;bottom:96px;z-index:9999;display:none;flex-direction:column;width:min(430px,calc(100vw - 24px));height:min(650px,calc(100dvh - 116px));overflow:hidden;border:1px solid rgba(127,127,127,.35);border-radius:24px;background:var(--panel,#14141c);color:var(--text,#f5f5f7);font:15px/1.55 system-ui,sans-serif;box-shadow:0 30px 80px rgba(0,0,0,.5)}' +
+    '#sl-chat.open{display:flex;animation:sl-pop .28s cubic-bezier(.2,.9,.3,1.2)}' +
+    '#sl-chat-head{display:flex;align-items:center;gap:13px;padding:18px 20px;background:linear-gradient(135deg,#6c5ce7,#4834d4 55%,#00b894);color:#fff}' +
+    '#sl-chat-avatar{display:grid;place-items:center;width:50px;height:50px;flex:0 0 50px;border-radius:16px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.35);font-size:26px}' +
+    '#sl-chat-head h2{margin:0;font-size:18px;line-height:1.25}' +
+    '#sl-chat-head p{margin:2px 0 0;font-size:13px;opacity:.92}' +
+    '#sl-chat-close{margin-left:auto;width:38px;height:38px;border:0;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:22px;line-height:1;cursor:pointer}' +
+    '#sl-chat-close:hover{background:rgba(255,255,255,.32)}' +
+    '#sl-chat-log{flex:1;padding:18px;overflow-y:auto;display:flex;flex-direction:column;gap:11px;background:radial-gradient(420px 220px at 100% 0,rgba(108,92,231,.16),transparent),rgba(127,127,127,.06)}' +
+    '.sl-msg{max-width:86%;padding:11px 15px;border-radius:18px;white-space:pre-wrap;word-break:break-word;box-shadow:0 4px 14px rgba(0,0,0,.12)}' +
+    '.sl-bot{align-self:flex-start;background:rgba(127,127,127,.16);border:1px solid rgba(127,127,127,.22);border-bottom-left-radius:6px}' +
+    '.sl-user{align-self:flex-end;background:linear-gradient(135deg,#6c5ce7,#4834d4);color:#fff;border-bottom-right-radius:6px}' +
+    '#sl-chat-suggest{padding:13px 16px 4px}' +
+    '#sl-chat-suggest p{margin:0 0 9px;font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;opacity:.65}' +
+    '#sl-chat-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}' +
+    '#sl-chat-chips button{padding:10px 12px;border:1px solid rgba(108,92,231,.55);border-radius:14px;background:rgba(108,92,231,.1);color:inherit;font:600 13.5px/1.35 system-ui,sans-serif;text-align:left;cursor:pointer;transition:background .18s,transform .18s}' +
+    '#sl-chat-chips button:hover{background:rgba(108,92,231,.28);transform:translateY(-1px)}' +
+    '#sl-chat-form{display:flex;gap:10px;padding:14px 16px 8px}' +
+    '#sl-chat-input{flex:1;min-width:0;border:1px solid rgba(127,127,127,.4);border-radius:999px;padding:13px 17px;background:transparent;color:inherit;font:inherit;outline:none}' +
+    '#sl-chat-input:focus{border-color:#6c5ce7;box-shadow:0 0 0 3px rgba(108,92,231,.25)}' +
+    '#sl-chat-form button{width:50px;height:50px;flex:0 0 50px;border:0;border-radius:50%;background:linear-gradient(135deg,#6c5ce7,#00b894);color:#fff;font-size:19px;cursor:pointer}' +
+    '#sl-chat-foot{padding:0 16px 12px;text-align:center;font-size:12px;opacity:.6}' +
+    '@media(max-width:560px){#sl-chat{right:12px;bottom:92px}#sl-chat-btn{right:14px;bottom:14px;height:58px}}';
   document.head.appendChild(style);
 
   var btn = document.createElement('button');
-  btn.id = 'sl-chat-btn'; btn.type = 'button'; btn.textContent = '💬';
-  btn.setAttribute('aria-label', 'Open AI chatbot / AI চ্যাটবট খুলুন');
+  btn.id = 'sl-chat-btn'; btn.type = 'button';
+  btn.innerHTML = '<span aria-hidden="true">💬</span><span>Ask AI</span><span class="sl-dot" aria-hidden="true"></span>';
+  btn.setAttribute('aria-label', 'Open AI chatbot');
   btn.setAttribute('aria-expanded', 'false');
 
   var box = document.createElement('section');
   box.id = 'sl-chat'; box.setAttribute('role', 'dialog');
   box.setAttribute('aria-label', 'AI FAQ chatbot');
   box.innerHTML =
-    '<div id="sl-chat-head"><span>🤖 AI Assistant · FAQ</span>' +
+    '<div id="sl-chat-head"><div id="sl-chat-avatar" aria-hidden="true">🤖</div>' +
+    '<div><h2>Likhon AI Assistant</h2><p>● Online · Replies instantly</p></div>' +
     '<button type="button" id="sl-chat-close" aria-label="Close chat">×</button></div>' +
     '<div id="sl-chat-log" aria-live="polite"></div>' +
-    '<div id="sl-chat-chips"></div>' +
+    '<div id="sl-chat-suggest"><p>Suggested questions</p><div id="sl-chat-chips"></div></div>' +
     '<form id="sl-chat-form"><input id="sl-chat-input" type="text" autocomplete="off" ' +
-    'placeholder="Ask a question… / প্রশ্ন করুন…" aria-label="Your question">' +
-    '<button type="submit">Send</button></form>';
+    'placeholder="Ask about projects, skills, contact…" aria-label="Your question">' +
+    '<button type="submit" aria-label="Send message">➤</button></form>' +
+    '<div id="sl-chat-foot">FAQ assistant · Answers in English &amp; Bangla</div>';
   document.body.appendChild(btn);
   document.body.appendChild(box);
 
@@ -108,10 +124,11 @@
   function ask(q) {
     q = (q || '').trim(); if (!q) return;
     add(q, 'sl-user'); input.value = '';
-    var typing = add('…', 'sl-bot');
-    setTimeout(function () { typing.textContent = answer(q); log.scrollTop = log.scrollHeight; }, 450);
+    var typing = add('● ● ●', 'sl-bot');
+    setTimeout(function () { typing.textContent = answer(q); log.scrollTop = log.scrollHeight; }, 500);
   }
-  ['Who is Likhon?', 'নকশী কীবোর্ড কী?', 'What projects?', 'How to contact?'].forEach(function (label) {
+  ['Who is Likhon?', 'What is Nokshi Keyboard?', 'What is Nabbo?',
+   'Show his projects', 'What are his skills?', 'How can I hire him?'].forEach(function (label) {
     var c = document.createElement('button');
     c.type = 'button'; c.textContent = label;
     c.addEventListener('click', function () { ask(label); });
@@ -121,7 +138,7 @@
     box.classList.toggle('open', open);
     btn.setAttribute('aria-expanded', String(open));
     if (open) {
-      if (!greeted) { greeted = true; add(document.documentElement.dataset.lang === 'bn' ? answer('হ্যালো') : answer('hello'), 'sl-bot'); }
+      if (!greeted) { greeted = true; add(answer('hello'), 'sl-bot'); }
       input.focus();
     }
   }
