@@ -109,7 +109,7 @@
     'placeholder="Ask about projects, skills, contact…" aria-label="Your question">' +
     '<button type="submit" aria-label="Send message">➤</button></form>' +
     '<div id="sl-chat-foot">FAQ assistant · Answers in English &amp; Bangla</div>';
-  document.body.appendChild(btn);
+  btn.setAttribute('translate', 'no'); box.setAttribute('translate', 'no'); box.setAttribute('lang', 'en'); document.body.appendChild(btn);
   document.body.appendChild(box);
 
   var log = box.querySelector('#sl-chat-log');
