@@ -27,7 +27,6 @@ Hi, I'm Rakesh Saha Likhon, a student from Sherpur, Bangladesh, and an Android a
 | --- | --- |
 | **Nokshi Keyboard** | A free, open-source Bangla keyboard for Android (v4.1.0) |
 | **Nabbo** | A free video and audio downloader for Android (v0.2.3 Beta) |
-| **VEXON MUSIC** | An ad-free, offline music player |
 | **FoodBox Nalitabari** | An e-commerce website for a cake business |
 | **Chayer Dam** | A free resources website |
 | **Ishwar Moni Kutir** | A website for a temple |
