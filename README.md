@@ -76,7 +76,7 @@ and visit `http://localhost:8000`.
 
 ## Licence
 
-© 2026 Rakesh Saha Likhon. All rights reserved.
+© 2027 Rakesh Saha Likhon. All rights reserved.
 
 This repository is made public for viewing purposes only. No part of this codebase — including its design, content and assets — may be copied, reused, modified or redistributed without prior written permission from the author. See the [LICENSE](LICENSE) file for full terms.
 
